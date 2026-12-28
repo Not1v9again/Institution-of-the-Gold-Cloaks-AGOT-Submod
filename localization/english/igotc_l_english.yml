@@ -1,0 +1,14 @@
+﻿l_english:
+ igotc_city_watch:0 "City Watch"
+ igotc_city_watch_flavor:0 "The City Watch of King's Landing guards the gates, patrols the streets, and keeps the king's peace. Though permanently maintained by the Crown, its watchmen lack standardized arms, equipment, and training."
+
+ igotc_institute_gold_cloaks_decision:0 "Institute the Gold Cloaks"
+ igotc_institute_gold_cloaks_decision_desc:0 "The City Watch is numerous but ill-equipped and inconsistently trained. With sufficient funds and capable leadership, it can be reorganized into a disciplined force outfitted in black mail and gloves, armed uniformly with short blades and cudgels, and distinguished throughout the realm by cloaks of golden wool."
+ igotc_institute_gold_cloaks_decision_tooltip:0 "Transform the City Watch into the Gold Cloaks"
+ igotc_institute_gold_cloaks_decision_confirm:0 "Institute the Gold Cloaks"
+ igotc_not_incapable_requirement:0 "You are #bold not#! incapable"
+ igotc_commander_martial_requirement:0 "The Commander of the City Watch must have at least [martial_i]#V 20#! [martial|E]"
+
+ igotc_gold_cloaks.0001.t:0 "The Gold Cloaks"
+ igotc_gold_cloaks.0001.desc:0 "[igotc_commander.GetTitledFirstName] has reorganized the City Watch from gate to gate. Every watchman is now issued standardized arms, black mail and gloves, while a cloak of golden wool marks him unmistakably as a servant of the Iron Throne.\n\nThe old watch has become a disciplined force. Throughout King's Landing, they already have a new name: the Gold Cloaks."
+ igotc_gold_cloaks.0001.a:0 "Let them keep the King's Peace."

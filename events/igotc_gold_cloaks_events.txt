@@ -1,0 +1,22 @@
+﻿namespace = igotc_gold_cloaks
+
+igotc_gold_cloaks.0001 = {
+	type = character_event
+	title = igotc_gold_cloaks.0001.t
+	desc = igotc_gold_cloaks.0001.desc
+	theme = realm
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+	right_portrait = {
+		character = scope:igotc_commander
+		animation = personality_bold
+	}
+
+	option = {
+		name = igotc_gold_cloaks.0001.a
+	}
+}
+

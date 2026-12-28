@@ -1,0 +1,85 @@
+﻿igotc_institute_gold_cloaks_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_invite_knights.dds"
+	}
+	decision_group_type = major
+	desc = igotc_institute_gold_cloaks_decision_desc
+	selection_tooltip = igotc_institute_gold_cloaks_decision_tooltip
+	confirm_text = igotc_institute_gold_cloaks_decision_confirm
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 0
+		empire = 12
+		hegemony = 12
+	}
+
+	is_shown = {
+		exists = global_var:igotc_eligible_campaign
+		has_title = title:h_the_iron_throne
+		capital_county = title:c_kings_landing
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = agot_goldcloaks_founded
+				target = flag:goldcloaks_founded
+			}
+		}
+		"number_maa_regiments_of_type(igotc_city_watch)" >= 1
+	}
+
+	is_valid = {
+		martial >= 20
+		gold >= 500
+		prestige >= 1000
+		is_at_war = no
+		custom_tooltip = {
+			text = igotc_not_incapable_requirement
+			is_incapable = no
+		}
+		custom_tooltip = {
+			text = igotc_commander_martial_requirement
+			exists = title:b_goldguard_heights.holder
+			title:b_goldguard_heights.holder = {
+				has_court_position = goldcloaks_court_position
+				martial >= 20
+			}
+		}
+	}
+
+	cost = {
+		gold = 500
+		prestige = 1000
+	}
+
+	effect = {
+		title:b_goldguard_heights.holder = {
+			save_scope_as = igotc_commander
+		}
+
+		add_to_global_variable_list = {
+			name = agot_goldcloaks_founded
+			target = flag:goldcloaks_founded
+		}
+
+		every_maa_regiment = {
+			limit = { is_maa_type = igotc_city_watch }
+			destroy_maa_regiment = yes
+		}
+
+		create_maa_regiment = {
+			type = goldcloaks
+			check_can_recruit = no
+			size = 1
+		}
+
+		scope:igotc_commander = { add_prestige = 500 }
+		dynasty ?= { add_dynasty_prestige = 100 }
+
+		trigger_event = igotc_gold_cloaks.0001
+	}
+
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+}

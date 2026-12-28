@@ -1,0 +1,57 @@
+﻿@igotc_provisions_cost = 3
+
+igotc_city_watch = {
+	type = skirmishers
+
+	damage = 15
+	toughness = 8
+	pursuit = 2
+	screen = 5
+
+	counters = {
+		light_cavalry = 2
+		camel_cavalry = 2
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_title = title:h_the_iron_throne
+		capital_county = title:c_kings_landing
+		exists = global_var:igotc_eligible_campaign
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = agot_goldcloaks_founded
+				target = flag:goldcloaks_founded
+			}
+		}
+	}
+
+	should_show_when_unavailable = {
+		has_title = title:h_the_iron_throne
+		capital_county = title:c_kings_landing
+		exists = global_var:igotc_eligible_campaign
+	}
+
+	max_regiments = 1
+	stack = 100
+
+	buy_cost = { gold = skirmisher_recruitment_cost }
+	low_maintenance_cost = { gold = skirmisher_low_maint_cost }
+	high_maintenance_cost = { gold = skirmisher_high_maint_cost }
+	provision_cost = @igotc_provisions_cost
+
+	ai_quality = { value = culture_ai_weight_skirmishers }
+
+	terrain_bonus = {
+		urban = { damage = 10 toughness = 4 pursuit = 1 screen = 3 }
+		majorroad_urban = { damage = 10 toughness = 4 pursuit = 1 screen = 3 }
+		minorroad_urban = { damage = 10 toughness = 4 pursuit = 1 screen = 3 }
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = -3 toughness = -2 pursuit = -1 screen = -1 }
+		harsh_winter = { damage = -6 toughness = -4 pursuit = -2 screen = -2 }
+	}
+
+	illustration = { reference = skirmishers }
+}

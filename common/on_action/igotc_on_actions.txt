@@ -1,0 +1,34 @@
+﻿on_game_start = {
+	on_actions = {
+		igotc_on_game_start
+	}
+}
+
+igotc_on_game_start = {
+	effect = {
+		if = {
+			limit = {
+				game_start_date >= 8010.1.1
+				game_start_date < 8104.1.1
+			}
+			set_global_variable = {
+				name = igotc_eligible_campaign
+				value = yes
+			}
+			title:h_the_iron_throne.holder ?= {
+				if = {
+					limit = {
+						capital_county = title:c_kings_landing
+						"number_maa_regiments_of_type(igotc_city_watch)" = 0
+					}
+					create_maa_regiment = {
+						type = igotc_city_watch
+						check_can_recruit = no
+						size = 1
+					}
+				}
+			}
+		}
+	}
+}
+
