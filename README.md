@@ -1,6 +1,6 @@
 # Institution of the Gold Cloaks - AGOT Submod
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3793073193) · [Version 1.0](https://steamcommunity.com/sharedfiles/filedetails/changelog/3793073193)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3793073193) · [Version 1.0.1](https://steamcommunity.com/sharedfiles/filedetails/changelog/3793073193)
 
 In campaigns that start between **10 and 103 AC**, the ruler of the Iron Throne can follow Prince Daemon Targaryen’s example and reform the City Watch of King’s Landing into the Gold Cloaks.
 
